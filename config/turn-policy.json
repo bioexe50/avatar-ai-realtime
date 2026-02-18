@@ -1,0 +1,6 @@
+{
+  "maxConsecutiveTurns": 2,
+  "maxWordsPerUtterance": 40,
+  "minUtterancesPerSegment": 2,
+  "maxUtterancesPerSegment": 8
+}

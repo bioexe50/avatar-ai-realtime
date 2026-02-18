@@ -1,0 +1,25 @@
+{
+  "defaultOffer": {
+    "name": "Offerta Live Esclusiva",
+    "description": "Installazione gratuita + primo mese omaggio per chi chiama durante la diretta",
+    "durationSec": 900,
+    "totalSlots": 20,
+    "ctaUrl": "https://progettoacque.it/impianto/depuratore-acqua-multiwater-acqua-pura-fredda-e-frizzante-dal-rubinetto-della-tua-cucina/",
+    "ctaText": "Chiama ora per approfittare dell'offerta live!",
+    "benefits": [
+      "Installazione gratuita",
+      "Primo mese omaggio",
+      "Sopralluogo senza impegno"
+    ],
+    "urgencyMessages": {
+      "timeHigh": "L'offerta scade tra pochi minuti!",
+      "timeMedium": "Ancora {minutes} minuti per approfittare dell'offerta",
+      "timeLow": "Avete tutto il tempo, l'offerta è valida per i prossimi {minutes} minuti",
+      "slotsHigh": "Solo {slots} posti rimasti, affrettatevi!",
+      "slotsMedium": "Restano ancora {slots} posti disponibili",
+      "slotsLow": "Abbiamo {slots} posti per questa offerta esclusiva",
+      "expired": "L'offerta live è terminata, ma potete comunque richiedere informazioni",
+      "soldOut": "Tutti i posti sono stati prenotati! Potete comunque contattarci"
+    }
+  }
+}

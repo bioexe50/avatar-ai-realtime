@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["./src/shared/*"],
+      "@chat-ingestion/*": ["./src/chat-ingestion/*"],
+      "@question-ranker/*": ["./src/question-ranker/*"],
+      "@show-director/*": ["./src/show-director/*"],
+      "@llm-engine/*": ["./src/llm-engine/*"],
+      "@avatar-adapter/*": ["./src/avatar-adapter/*"],
+      "@offer-engine/*": ["./src/offer-engine/*"],
+      "@stream-compositor/*": ["./src/stream-compositor/*"],
+      "@api-gateway/*": ["./src/api-gateway/*"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

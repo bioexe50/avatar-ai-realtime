@@ -1,0 +1,15 @@
+import 'dotenv/config';
+import { google } from 'googleapis';
+import { writeFileSync, mkdirSync } from 'fs';
+import { resolve } from 'path';
+import { createInterface } from 'readline';
+const TOKEN_PATH = resolve(process.cwd(), 'config', 'youtube-tokens.json');
+const clientId = process.env.YOUTUBE_CLIENT_ID!;
+const clientSecret = process.env.YOUTUBE_CLIENT_SECRET!;
+const oauth2Client = new google.auth.OAuth2(clientId, clientSecret, 'http://localhost:3456/oauth2callback');
+const authUrl = oauth2Client.generateAuthUrl({ access_type: 'offline', scope: ['https://www.googleapis.com/auth/youtube.readonly', 'https://www.googleapis.com/auth/youtube'], prompt: 'consent' });
+console.log('\nApri questo URL nel browser:\n');
+console.log(authUrl);
+console.log('\nDopo aver autorizzato, il browser dara errore. Copia la URL dalla barra.\n');
+const rl = createInterface({ input: process.stdin, output: process.stdout });
+rl.question('Incolla la URL qui: ', async (answer) => { rl.close(); const code = new URL(answer.trim()).searchParams.get('code'); if (!code) { console.error('Codice non trovato!'); process.exit(1); } const { tokens } = await oauth2Client.getToken(code); mkdirSync('config', { recursive: true }); writeFileSync(TOKEN_PATH, JSON.stringify(tokens, null, 2)); console.log('Token salvati! Refresh token:', tokens.refresh_token ? 'OK' : 'MANCANTE'); });

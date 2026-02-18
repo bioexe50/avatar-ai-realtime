@@ -1,0 +1,52 @@
+[
+  {
+    "phase": "INTRO",
+    "defaultDurationSec": 60,
+    "transitionRules": [
+      { "type": "TIMER", "config": { "durationSec": 60 } }
+    ],
+    "nextPhase": "PITCH"
+  },
+  {
+    "phase": "PITCH",
+    "defaultDurationSec": 240,
+    "transitionRules": [
+      { "type": "TIMER", "config": { "durationSec": 240 } },
+      { "type": "QUEUE_THRESHOLD", "config": { "minQueueSize": 3, "minScore": 0.7 } }
+    ],
+    "nextPhase": "DEMO"
+  },
+  {
+    "phase": "DEMO",
+    "defaultDurationSec": 180,
+    "transitionRules": [
+      { "type": "TIMER", "config": { "durationSec": 180 } },
+      { "type": "QUEUE_THRESHOLD", "config": { "minQueueSize": 3, "minScore": 0.7 } }
+    ],
+    "nextPhase": "OFFER"
+  },
+  {
+    "phase": "QNA",
+    "defaultDurationSec": 90,
+    "transitionRules": [
+      { "type": "TIMER", "config": { "durationSec": 90 } }
+    ],
+    "nextPhase": "PITCH"
+  },
+  {
+    "phase": "OFFER",
+    "defaultDurationSec": 120,
+    "transitionRules": [
+      { "type": "TIMER", "config": { "durationSec": 120 } }
+    ],
+    "nextPhase": "CLOSE"
+  },
+  {
+    "phase": "CLOSE",
+    "defaultDurationSec": 60,
+    "transitionRules": [
+      { "type": "TIMER", "config": { "durationSec": 60 } }
+    ],
+    "nextPhase": "PITCH"
+  }
+]

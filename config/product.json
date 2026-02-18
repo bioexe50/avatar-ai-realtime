@@ -1,0 +1,100 @@
+{
+  "name": "Multiwater",
+  "tagline": "Acqua pura, fredda e frizzante dal rubinetto della tua cucina",
+  "description": "MULTIWATER è il depuratore d'acqua posizionabile ovunque per avere sempre acqua naturale, fredda e frizzante. Installabile sul piano della cucina, in ufficio o nella casa al mare. Anche senza installazione idrica grazie alla ricarica dall'alto.",
+  "features": [
+    "Acqua naturale, fredda e frizzante in un unico dispositivo",
+    "Filtro a carboni attivi con ioni d'argento: rimuove cloro, amianto, pesticidi, piombo, benzene, atrazina",
+    "Ricarica dall'alto: nessuna installazione idrica obbligatoria, posizionabile ovunque",
+    "Erogazione a dosi o in continuo",
+    "Pannelli colorati intercambiabili: 8 colori disponibili per adattarsi a ogni ambiente",
+    "Design compatto: solo 23x48x47 cm",
+    "Riduce il consumo di bottiglie di plastica del 90%",
+    "Riduce le emissioni di CO2 legate al trasporto di acqua in bottiglia"
+  ],
+  "price": 29.90,
+  "currency": "EUR",
+  "priceModel": "rental",
+  "priceLabel": "€29,90 al mese in comodato d'uso — paghi solo la manutenzione, IVA inclusa",
+  "discounts": [],
+  "guarantees": [
+    "Depuratore in comodato d'uso: nessun acquisto necessario",
+    "Manutenzione inclusa nel canone mensile",
+    "Assistenza tecnica dedicata",
+    "Sostituzione componenti inclusa"
+  ],
+  "hardLimits": {
+    "minPrice": 29.90,
+    "maxDiscountPercent": 0,
+    "forbiddenClaims": [
+      "Non menzionare il prezzo di vendita diretta a meno che il cliente non lo chieda esplicitamente",
+      "Non promettere sconti sul canone mensile",
+      "Non fare claim medici o sanitari sull'acqua filtrata",
+      "Non dire che l'acqua diventa 'più sana' o 'curativa' — il filtro migliora gusto e rimuove sostanze indesiderate",
+      "Non confrontare direttamente con marchi concorrenti per nome"
+    ]
+  },
+  "keywords": [
+    "depuratore", "acqua", "filtro", "frizzante", "fredda", "naturale",
+    "rubinetto", "cucina", "carboni attivi", "cloro", "calcare",
+    "bottiglie", "plastica", "comodato", "manutenzione", "installazione",
+    "multiwater", "progetto acque", "ioni argento", "pesticidi",
+    "piombo", "benzene", "atrazina", "amianto", "CO2", "ecologico"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater.jpg",
+      "alt": "Multiwater - Nero"
+    },
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater-verde.webp",
+      "alt": "Multiwater - Verde Frog"
+    },
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater-rosso.webp",
+      "alt": "Multiwater - Rosso Passion"
+    },
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater-giallo.webp",
+      "alt": "Multiwater - Giallo Canaria"
+    },
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater-celeste.webp",
+      "alt": "Multiwater - Celeste Adriatico"
+    },
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater-bianco.webp",
+      "alt": "Multiwater - Bianco"
+    },
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater-azzurro.webp",
+      "alt": "Multiwater - Azzurro Tirreno"
+    },
+    {
+      "type": "image",
+      "url": "https://progettoacque.it/wp-content/uploads/2024/05/depuratore-acqua-frigogasatore-acqua-liscia-e-frizzante-multiwater-arancio.webp",
+      "alt": "Multiwater - Arancio Mandarino"
+    }
+  ],
+  "variants": [
+    { "name": "Colore", "value": "Nero" },
+    { "name": "Colore", "value": "Verde Frog" },
+    { "name": "Colore", "value": "Rosso Passion" },
+    { "name": "Colore", "value": "Giallo Canaria" },
+    { "name": "Colore", "value": "Celeste Adriatico" },
+    { "name": "Colore", "value": "Bianco" },
+    { "name": "Colore", "value": "Azzurro Tirreno" },
+    { "name": "Colore", "value": "Arancio Mandarino" }
+  ],
+  "ctaUrl": "https://progettoacque.it/impianto/depuratore-acqua-multiwater-acqua-pura-fredda-e-frizzante-dal-rubinetto-della-tua-cucina/",
+  "ctaText": "Richiedi informazioni su Multiwater",
+  "companyName": "Progetto Acque S.r.l.",
+  "companyUrl": "https://progettoacque.it"
+}

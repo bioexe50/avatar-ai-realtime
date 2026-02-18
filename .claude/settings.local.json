@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(pnpm init:*)",
+      "Bash(pnpm add:*)",
+      "Bash(npm install:*)",
+      "Bash(corepack enable:*)",
+      "Bash(corepack prepare:*)",
+      "Bash(pnpm build:*)",
+      "Bash(pnpm start:*)",
+      "Bash(pnpm demo:*)",
+      "Bash(timeout 12 pnpm run chat-test:*)",
+      "Bash(timeout 15 pnpm run ranker-test:*)",
+      "Bash(pnpm run director-test:*)",
+      "Bash(LLM_PROVIDER=mock pnpm run llm-test:*)",
+      "Bash(pnpm run llm-test:*)",
+      "Bash(DEMO_DURATION_SEC=15 LLM_PROVIDER=mock pnpm run demo:*)",
+      "Bash(DEMO_DURATION_SEC=10 LLM_PROVIDER=mock pnpm run demo:*)",
+      "Bash(pnpm run tts-test:*)",
+      "Bash(pnpm run avatar-test:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(pnpm run compositor-test:*)",
+      "Bash(timeout 10 pnpm run chat-test:*)",
+      "Bash(pnpm run build:*)",
+      "Bash(pnpm run offer-test:*)",
+      "Bash(test:*)",
+      "Bash(pnpm run stream-test:*)",
+      "Bash(gh repo view:*)",
+      "Bash(git --version)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
